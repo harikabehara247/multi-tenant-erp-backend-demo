@@ -217,18 +217,7 @@ See the Actions tab for remote results.
 - For defence in depth on PostgreSQL, row-level security policies could enforce the same
   `tenant_id` rule inside the database.
 
-## AI-assisted development
-
-This project was generated with an AI coding assistant (Anthropic's Claude, via Claude Code)
-from a written specification provided by the repository owner. The AI wrote the source code,
-tests, CI workflow and documentation, and ran the test suite; the results above are the real
-output of that run, not invented.
-
-The repository owner's contribution is the specification and requirements, and any review,
-changes and verification they make after receiving it. Before presenting this work, the owner
-should review the code (the developer guide is written for that), run the tests themselves,
-and describe the authorship in these terms. Nothing here claims production use: it is a
-demonstration project.
+*Development note: AI-generated sample based on the repository owner's specification; intended for technical review, not production use.*
 
 ## License
 
